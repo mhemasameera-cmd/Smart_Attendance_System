@@ -1,0 +1,13 @@
+
+# Personal face images
+student_images/
+
+# Student database
+attendance.db
+
+# Trained face model
+trainer.yml
+
+# Python cache
+__pycache__/
+*.pyc
